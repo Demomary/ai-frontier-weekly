@@ -23,6 +23,7 @@
 | 2026-11-24 | SimPWM | 用显式模拟器状态检验视频世界模型是否遵循物体状态；代码开源 | [arXiv](https://arxiv.org/abs/2611.32786) / [GitHub](https://github.com/TingtingLiao/SimPWM) |
 | 2026-11-24 | Zoomlion | bauma CHINA 展示 AI 挖掘机与工程机器人，属于展会演示而非已确认规模化部署 | [官方报道](https://en.zoomlion.com/news/news-detail-614209.htm) |
 | 2026-11-29 | Samsung | Reuters 报道人形机器人原型内部展示及 CES 计划；公司未确认 | [Reuters](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/) |
+| 2026-11-25 | XPENG Turing Physical AI / IRON | 发布三层 Physical AI 架构并公开展示 76-DoF 人形机器人；门店训练计划在 2027 Q1，非当前规模化部署 | [官方发布](https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174) |
 
 核验重点：真机试验次数、触觉/力控、跨本体迁移、仿真随机化覆盖率，以及演示到客户生产部署之间的差距。
 
