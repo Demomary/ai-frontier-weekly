@@ -25,3 +25,8 @@
 - [Google Personal Intelligence，2026-11-23](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/)
 
 继续跟踪：连续采集、事件切分、端侧推理、功耗/热设计、隐私提示和长期视觉记忆的可检索性。
+
+### 2026-W48 设备与入口口径补充
+
+- Meta Ray-Ban Meta Gen 3 / Audio 与 Muse 进入眼镜的计划，已在 2026-09-23 Connect 发布；W48 的 11-23 Muse UK 是个人 Agent 地区开放，不是新眼镜硬件或新连续视觉记忆功能。
+- Zoomlion 在 bauma CHINA 展示 AR/AI 智能眼镜用于远程专家指导和技术知识检索，属于工业服务场景，不等同于全天候第一视角记忆设备。
