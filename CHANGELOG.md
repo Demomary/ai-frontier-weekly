@@ -20,3 +20,4 @@
 - 新增具身智能 Agent 执行闭环与工业 AI 控制边界两张原创 SVG 信息图，存放于 assets/2026-W48/。
 - 周报引用商汤与中联重科官方原图，并链接 AMD Helios 官方 Press Kit；图注区分真机实验、展会演示和产品示意图。
 - 更新基础模型、Agent/Harness、具身智能、AI 眼镜、现实交互、工业 AI、硬件与开源生态专题追踪。
+- 补充 W48：加入小鹏 Turing Physical AI / IRON 官方发布，以及 Google Fuse 社交推理框架；区分新闻发布日期与论文首次提交日期。
