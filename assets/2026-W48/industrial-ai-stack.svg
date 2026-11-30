@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071827"/><stop offset="1" stop-color="#163b50"/></linearGradient>
+<linearGradient id="ai" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<linearGradient id="ed" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+<linearGradient id="pl" x2="1" y2="1"><stop stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+<filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#020617" flood-opacity=".2"/></filter>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#718ba4"/></marker>
+<style>.z{font-family:'Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif}.t{font-size:40px;font-weight:800;fill:#f8fafc}.s{font-size:19px;fill:#c2d3e5}.h{font-size:22px;font-weight:800;fill:#142b44}.b{font-size:18px;fill:#304960}.k{font-size:14px;font-weight:800;letter-spacing:1px}</style>
+</defs>
+<rect width="1600" height="900" rx="26" fill="#f1f5f9"/><rect width="1600" height="170" rx="26" fill="url(#bg)"/>
+<text x="58" y="72" class="z t">工业 AI 的落地边界：云端智能、边缘推理、PLC 确定性控制</text>
+<text x="60" y="116" class="z s">Siemens、Schneider Electric 与 ABB 本周更新，指向同一条工程路线：AI 进入工程与设备层，但控制边界必须清晰</text>
+<text x="60" y="148" class="z s">原创工程归纳图，不是厂商官方系统架构；具体接口和功能以产品手册与现场验证为准</text>
+<g filter="url(#s)"><rect x="60" y="210" width="1080" height="125" rx="18" fill="#fff"/><rect x="60" y="365" width="1080" height="125" rx="18" fill="#fff"/><rect x="60" y="520" width="1080" height="125" rx="18" fill="#fff"/><rect x="60" y="675" width="1080" height="125" rx="18" fill="#fff"/><rect x="1180" y="210" width="360" height="590" rx="18" fill="#fff7ed"/></g>
+<g class="z">
+<rect x="60" y="210" width="14" height="125" rx="7" fill="url(#ai)"/><text x="100" y="250" class="k" fill="#6d28d9">LAYER 01 / BUSINESS &amp; ENGINEERING</text><text x="100" y="290" class="h">目标层：生产计划与工程 Agent</text><text x="100" y="320" class="b">排产优化、TIA Portal / PCS 7 工程辅助、设备知识检索</text>
+<rect x="60" y="365" width="14" height="125" rx="7" fill="#8b5cf6"/><text x="100" y="405" class="k" fill="#6d28d9">LAYER 02 / VALIDATION &amp; GOVERNANCE</text><text x="100" y="445" class="h">验证层：数字孪生、仿真、代码审查与人工审批</text><text x="100" y="475" class="b">验证工艺约束、I/O、互锁与异常工况后，再进入工程流程</text>
+<rect x="60" y="520" width="14" height="125" rx="7" fill="url(#ed)"/><text x="100" y="560" class="k" fill="#0e7490">LAYER 03 / INDUSTRIAL EDGE</text><text x="100" y="600" class="h">边缘层：本地模型推理与设备数据处理</text><text x="100" y="630" class="b">视觉质检、设备诊断、状态估计、预测维护；模型可在边缘节点运行</text>
+<rect x="60" y="675" width="14" height="125" rx="7" fill="url(#pl)"/><text x="100" y="715" class="k" fill="#15803d">LAYER 04 / DETERMINISTIC CONTROL</text><text x="100" y="755" class="h">控制层：PLC、运动控制器、驱动器与安全回路</text><text x="100" y="785" class="b">周期任务、互锁、急停和确定性运动控制由经过验证的控制逻辑承担</text>
+<text x="1210" y="255" class="k" fill="#b45309">CONTROL BOUNDARY</text><text x="1210" y="300" class="h">必须守住的边界</text><text x="1210" y="350" class="b">AI 负责建议、优化、生成</text><text x="1210" y="380" class="b">和诊断；不能默认接管</text><text x="1210" y="410" class="b">安全功能。</text>
+<line x1="1210" y1="440" x2="1510" y2="440" stroke="#fed7aa" stroke-width="2"/>
+<text x="1210" y="485" class="h">本周厂商信号</text><text x="1210" y="530" class="b">Siemens：Industrial Edge</text><text x="1210" y="560" class="b">模型经 PROFINET 接 S7</text><text x="1210" y="610" class="b">Schneider + AWS：云边协同</text><text x="1210" y="640" class="b">时间关键任务留在现场</text><text x="1210" y="690" class="b">ABB：电机内置感知与边缘</text><text x="1210" y="720" class="b">诊断，补齐设备数据</text><text x="1210" y="765" font-size="15" fill="#64748b">厂商发布不等于客户现场</text><text x="1210" y="787" font-size="15" fill="#64748b">已规模化部署</text>
+</g>
+<g stroke="#718ba4" stroke-width="4" fill="none" marker-end="url(#ar)"><path d="M600 337V358"/><path d="M600 492V513"/><path d="M600 647V668"/></g>
+<rect x="60" y="825" width="1480" height="45" rx="12" fill="#dbeafe"/><text x="88" y="855" class="z b">现场层：传感器 / 相机 / 电机 / 机器人 / 远程 I/O / 工业网络</text>
+<text x="58" y="895" class="z" font-size="15" fill="#64748b">工程原则：AI 走数据面和工程验证链路；PLC 执行确定性控制；用版本、测试、审计和安全联锁管理两者接口。</text>
+</svg>
