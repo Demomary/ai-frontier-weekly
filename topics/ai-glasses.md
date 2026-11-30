@@ -16,3 +16,12 @@
 
 | 日期 | 公司/机构/产品 | 进展 | 证据与来源 |
 |---|---|---|---|
+
+## 2026-W48 更新
+
+本周未发现新的 AI 眼镜硬件发布或连续第一视角视觉记忆能力突破。Meta Muse UK 与 Google Personal Intelligence 是跨应用上下文/个人 Agent 的软件入口，不应与眼镜上的持续视觉感知混为一谈。
+
+- [Meta Muse UK，2026-11-23](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/)
+- [Google Personal Intelligence，2026-11-23](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/)
+
+继续跟踪：连续采集、事件切分、端侧推理、功耗/热设计、隐私提示和长期视觉记忆的可检索性。
