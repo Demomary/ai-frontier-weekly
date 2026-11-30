@@ -6,3 +6,11 @@
 
 | 日期 | 模型/机构 | 进展 | 证据与来源 |
 |---|---|---|---|
+
+## 2026-W48 更新
+
+| 日期 | 模型/机构 | 进展 | 证据与来源 |
+|---|---|---|---|
+| 2026-11-23 | OpenAI GPT-6.2 Chat | ChatGPT Chat 标签页推送场景调优版本；官方内部图像理解、指令遵循与 BrowseComp 指标提升。不是新模型家族；System Card 将网络安全能力列入 Critical 阈值 | [Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) / [System Card](https://deploymentsafety.openai.com/gpt-6-2-chatgpt/safety-overview) |
+
+本周未发现 Anthropic、Google/DeepMind、DeepSeek 发布新的主流基础模型家族；重点变化转向 Agent 产品、评测基准和工业应用。
