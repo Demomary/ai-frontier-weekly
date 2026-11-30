@@ -25,3 +25,8 @@
 | 2026-11-29 | Samsung | Reuters 报道人形机器人原型内部展示及 CES 计划；公司未确认 | [Reuters](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/) |
 
 核验重点：真机试验次数、触觉/力控、跨本体迁移、仿真随机化覆盖率，以及演示到客户生产部署之间的差距。
+
+### 2026-W48 评测口径补充
+
+- SenseNova-RoboRSI-27B：商汤称同一份仿真训练权重仅做观测/状态/控制接口适配，未用真机数据训练或微调。真机每项任务 n=10。RoboDojo 对比表中 Opus 5.5 为 40.7、RoboRSI 为 34.7、GPT-6 Astra 为 27.6；GPT-6 Astra 成绩来自官方榜单，其他模型使用 seed 0 / layout 0 的通用 Harness，比较口径不完全一致。
+- PyRUA-Dex：真机上展示冻结程序执行，但论文明确说明可靠性主要在校准仿真中统计，并未进行大量重复硬件试验；持续接触、力控制、滑移和触觉仿真仍是局限。新钢琴曲目通常需要 30 分钟至 1 小时迭代。
