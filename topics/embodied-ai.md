@@ -13,3 +13,15 @@
 
 | 日期 | 公司/机构/项目 | 进展 | 证据与来源 |
 |---|---|---|---|
+
+## 2026-W48 更新
+
+| 日期 | 公司/机构/项目 | 进展 | 证据与来源 |
+|---|---|---|---|
+| 2026-11-25/26 | SenseTime RoboRSI-27B | 模型与 Harness 协同迭代；公布 Piper/Piper X 真机小样本结果，RoboDojo 代码与复现指南开源 | [发布说明](https://www.sensetime.com/cn/news/sensenova-roborsi-27b-official-release-20261126-1025) / [GitHub](https://github.com/OpenSenseNova/SenseNova-RoboRSI) |
+| 2026-11-24 | PyRUA-Dex | 多个 Coding Agent 在仿真中探索灵巧操作并蒸馏为冻结程序；22-DoF 双手真机实验 | [arXiv](https://arxiv.org/abs/2611.33144) |
+| 2026-11-24 | SimPWM | 用显式模拟器状态检验视频世界模型是否遵循物体状态；代码开源 | [arXiv](https://arxiv.org/abs/2611.32786) / [GitHub](https://github.com/TingtingLiao/SimPWM) |
+| 2026-11-24 | Zoomlion | bauma CHINA 展示 AI 挖掘机与工程机器人，属于展会演示而非已确认规模化部署 | [官方报道](https://en.zoomlion.com/news/news-detail-614209.htm) |
+| 2026-11-29 | Samsung | Reuters 报道人形机器人原型内部展示及 CES 计划；公司未确认 | [Reuters](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/) |
+
+核验重点：真机试验次数、触觉/力控、跨本体迁移、仿真随机化覆盖率，以及演示到客户生产部署之间的差距。
