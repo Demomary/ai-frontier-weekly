@@ -16,3 +16,7 @@
 | 2026-11-23 | Google Personal Intelligence | AI Mode 可选择连接 Wallet，Drive/Gemini 上下文计划后续推出 | [Google](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
 
 关注指标：端到端延迟、打断率、轮次判断、语种覆盖、隐私授权与安全过滤。
+
+### 2026-W48 技术范围补充
+
+AWS Transcribe Turbo 的语义轮次判断与 Runtime ASR hints 在首发时仅支持英语，其他流式语言计划于 2026 年 12 月底前推出。中文进入批处理预览，但不是首发流式语种。AWS 公布的 WER、延迟、打断率和菜单路由指标均为厂商数据。
