@@ -14,3 +14,14 @@
 
 | 日期 | 公司/机构/项目 | 进展 | 证据与来源 |
 |---|---|---|---|
+
+## 2026-W48 更新
+
+| 日期 | 公司/机构/项目 | 进展 | 证据与来源 |
+|---|---|---|---|
+| 2026-11-24 | Siemens | TIA Portal/PCS 7 工程 Agent、生产计划 Agent、仿真验证、Industrial Edge 模型经 PROFINET 连接 S7；S7-1500 多核支持与 AAS 设备数据 | [Siemens SPS 2026](https://press.siemens.com/global/en/pressrelease/siemens-advances-its-automation-portfolio-toward-ai-powered-autonomous-production) |
+| 2026-11-25 | Schneider Electric + AWS | Open Software-Defined Automation 与 AWS 云边/AI 集成；强调时间关键任务留在现场 | [联合公告](https://www.se.com/ww/en/about-us/newsroom/news/press-releases/Manufacturers-can-scale-Industrial-Intelligence-faster-with-Schneider-Electric-Open-SoftwareDefined-Automation-on-AWS-6b06d16ae303219ee205f1c3/) |
+| 2026-11-24 | ABB Intelleqt | 低压电机集成传感、边缘处理和无线连接；进入客户共创阶段，计划 2027 年扩大推广 | [ABB](https://www.abb.com/global/en/news/140646/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelligence) |
+| 2026-11-24 | Zoomlion | 展示 AI 挖掘机、RobotOps 与多机协同方案；展会演示，不等于客户规模化运行 | [Zoomlion](https://en.zoomlion.com/news/news-detail-614209.htm) |
+
+工程原则：AI 进入工程与边缘推理链路，但 PLC 周期控制、安全互锁和急停仍应保持确定性与独立验证。
