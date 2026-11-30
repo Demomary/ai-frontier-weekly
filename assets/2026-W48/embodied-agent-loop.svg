@@ -33,7 +33,7 @@
 <g class="z">
 <text x="80" y="692" class="k" fill="#6d28d9">PAPER / PyRUA-Dex</text><text x="80" y="750" class="m">72.9</text><text x="80" y="782" class="b">Bench2Dex 得分</text><text x="80" y="810" class="b">DexJoCo 全随机化成功率 81%</text>
 <text x="595" y="692" class="k" fill="#0e7490">VENDOR / RoboRSI-27B</text><text x="595" y="750" class="m">9 / 10</text><text x="595" y="782" class="b">Piper X 积木堆叠</text><text x="595" y="810" class="b">Piper 抓放 6 / 10；每项 n=10</text>
-<text x="1110" y="692" class="k" fill="#b45309">ENGINEERING CAVEAT</text><text x="1110" y="740" class="h">接触力仍是难点</text><text x="1110" y="780" class="b">持续接触、滑移、柔性物体</text><text x="1110" y="810" class="b">小样本真机结果不等于产线可靠性</text>
+<text x="1110" y="692" class="k" fill="#b45309">ENGINEERING CAVEAT</text><text x="1110" y="740" class="h">接触力仍是难点</text><text x="1110" y="780" class="b">持续接触、滑移、柔性物体</text><text x="1110" y="810" class="b">PyRUA 真机演示不等于重复试验统计</text>
 </g>
-<text x="58" y="870" class="z" font-size="15" fill="#64748b">原创技术归纳。PyRUA-Dex 为 arXiv 预印本；RoboRSI 真机数据来自厂商自报，尚非独立复现。</text>
+<text x="58" y="870" class="z" font-size="15" fill="#64748b">原创技术归纳。PyRUA-Dex 为 arXiv 预印本；RoboRSI 真机数据为厂商自报、每项 n=10；PyRUA-Dex 真机展示程序运行，可靠性主要在校准仿真中统计。</text>
 </svg>
