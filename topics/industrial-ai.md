@@ -25,3 +25,7 @@
 | 2026-11-24 | Zoomlion | 展示 AI 挖掘机、RobotOps 与多机协同方案；展会演示，不等于客户规模化运行 | [Zoomlion](https://en.zoomlion.com/news/news-detail-614209.htm) |
 
 工程原则：AI 进入工程与边缘推理链路，但 PLC 周期控制、安全互锁和急停仍应保持确定性与独立验证。
+
+### 2026-W48 ABB 接口补充
+
+ABB Intelleqt 产品资料说明，电机内置连续传感、边缘处理、无线连接和能量采集；本地可离线诊断，原始数据可导出，并可通过 MQTT/JSON 接入 SCADA、ERP、CMMS 等平台。该能力仍处客户共创阶段，全面推广计划为 2027 年。
