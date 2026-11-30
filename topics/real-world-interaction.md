@@ -6,3 +6,13 @@
 
 | 日期 | 公司/机构/产品 | 进展 | 证据与来源 |
 |---|---|---|---|
+
+## 2026-W48 更新
+
+| 日期 | 公司/机构/产品 | 进展 | 证据与来源 |
+|---|---|---|---|
+| 2026-11-25 | AWS Transcribe Turbo | 增加语义轮次判断与逐轮 ASR hints；中文进入批处理预览，但首发流式语言列表不含中文 | [AWS 公告](https://aws.amazon.com/cn/about-aws/whats-new/2026/11/transcribe-turbo-preview/) |
+| 2026-11-25 | Telstra + Google Gemini | Santa Hotline 升级为动态双向语音 Agent，属于季节性真实服务 | [Google](https://blog.google/intl/en-au/feed/telstras-santa-hotline-gets-a-gemini-upgrade/) |
+| 2026-11-23 | Google Personal Intelligence | AI Mode 可选择连接 Wallet，Drive/Gemini 上下文计划后续推出 | [Google](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
+
+关注指标：端到端延迟、打断率、轮次判断、语种覆盖、隐私授权与安全过滤。
