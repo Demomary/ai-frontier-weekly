@@ -21,3 +21,9 @@
 - 周报引用商汤与中联重科官方原图，并链接 AMD Helios 官方 Press Kit；图注区分真机实验、展会演示和产品示意图。
 - 更新基础模型、Agent/Harness、具身智能、AI 眼镜、现实交互、工业 AI、硬件与开源生态专题追踪。
 - 补充 W48：加入小鹏 Turing Physical AI / IRON 官方发布，以及 Google Fuse 社交推理框架；区分新闻发布日期与论文首次提交日期。
+
+## 2026-12-07
+- 新增 2026-W49 周报，覆盖 2026-11-30 至 2026-12-06。
+- 新增原创 Agentic AI 工程架构 SVG，位于 assets/2026-W49/；图中明确标注为分析性概念架构，不冒充厂商内部实现图。
+- 收录 Amazon Ergo、OpenAI dots、Gemini 4 Live、MedGemma 2、CellGemma、Trainium/NVIDIA 模型平台及后量子密码联合声明等经原始来源核验的进展。
+- 对具身智能、AI 眼镜、工业 AI 等方向未达到收录门槛的内容明确留白，区分发布、路线图、实验室验证与规模化部署。
