@@ -27,3 +27,9 @@
 - 新增原创 Agentic AI 工程架构 SVG，位于 assets/2026-W49/；图中明确标注为分析性概念架构，不冒充厂商内部实现图。
 - 收录 Amazon Ergo、OpenAI dots、Gemini 4 Live、MedGemma 2、CellGemma、Trainium/NVIDIA 模型平台及后量子密码联合声明等经原始来源核验的进展。
 - 对具身智能、AI 眼镜、工业 AI 等方向未达到收录门槛的内容明确留白，区分发布、路线图、实验室验证与规模化部署。
+
+## 2026-12-14
+- 新增 2026-W50 周报，覆盖 2026-12-07 至 2026-12-13。
+- 新增原创 W50 概览 SVG 信息图，位于 assets/2026-W50/weekly-map.svg；图中数字与结论对应报告内原始来源。
+- 收录 GPT-6.3 Astra、Codex CLI 迭代、Humanoid World、Gemini Transcribe、AlphaFold Kinome、CryoAnalysisBench 与 Anthropic 风险评估更新。
+- 明确区分厂商基准、产品发布、预印本/实机实验与规模化部署；未达到证据门槛的 AI 眼镜、工业 AI 与硬件消息不强行收录。
