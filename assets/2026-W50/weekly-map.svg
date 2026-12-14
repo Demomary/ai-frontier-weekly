@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071a34"/><stop offset="1" stop-color="#123d63"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#031225" flood-opacity=".22"/></filter>
+ <style>
+ .h{font:700 36px sans-serif;fill:#f8fafc}.sub{font:500 17px sans-serif;fill:#b9d8ee}
+ .k{font:700 22px sans-serif;fill:#f8fafc}.t{font:600 19px sans-serif;fill:#10243c}
+ .b{font:400 16px sans-serif;fill:#334b62}.small{font:500 14px sans-serif;fill:#c7dceb}
+ .num{font:700 31px sans-serif;fill:#0f3855}.label{font:700 16px sans-serif;fill:#0d4261}
+ </style>
+</defs>
+<rect width="1600" height="900" fill="#eef4f8"/>
+<rect width="1600" height="220" fill="url(#bg)"/>
+<circle cx="1450" cy="20" r="270" fill="none" stroke="#2b7395" stroke-width="2" opacity=".3"/>
+<circle cx="1450" cy="20" r="205" fill="none" stroke="#2b7395" stroke-width="2" opacity=".3"/>
+<path d="M1050 0L1600 220M1190 0L1600 160M1320 0L1600 105" stroke="#2b7395" opacity=".25" stroke-width="2"/>
+<text x="64" y="76" class="h" font-size="44">AI 技术与产业周报</text>
+<text x="66" y="119" class="sub">2026 · W50　|　12.07 — 12.13　|　技术进展 / 工程落地 / 证据边界</text>
+<rect x="64" y="151" width="1472" height="1" fill="#4c7996" opacity=".6"/>
+<text x="66" y="185" class="small">本周主线：长时 Agent　·　原生音视频　·　机器人 Sim-to-Real　·　AI for Science</text>
+<g filter="url(#shadow)">
+ <rect x="64" y="252" width="710" height="248" rx="18" fill="#fff"/>
+ <rect x="64" y="252" width="710" height="10" rx="5" fill="#1684bd"/>
+ <rect x="826" y="252" width="710" height="248" rx="18" fill="#fff"/>
+ <rect x="826" y="252" width="710" height="10" rx="5" fill="#0e9c94"/>
+ <rect x="64" y="530" width="710" height="248" rx="18" fill="#fff"/>
+ <rect x="64" y="530" width="710" height="10" rx="5" fill="#8b65c9"/>
+ <rect x="826" y="530" width="710" height="248" rx="18" fill="#fff"/>
+ <rect x="826" y="530" width="710" height="10" rx="5" fill="#d28a35"/>
+</g>
+<text x="96" y="302" class="label">01 / FOUNDATION MODEL</text>
+<text x="96" y="350" class="num">GPT-6.3 Astra</text>
+<text x="96" y="389" class="b">原生音频 / 视频理解</text>
+<text x="96" y="418" class="b">Persistent mode：API Beta，单任务最长 24 小时</text>
+<rect x="96" y="447" width="640" height="32" rx="8" fill="#e5f4fb"/>
+<text x="112" y="469" class="label">意义：模型能力与运行时、工具权限、任务恢复深度耦合</text>
+<text x="858" y="302" class="label">02 / AGENT ENGINEERING</text>
+<text x="858" y="350" class="num">Codex CLI 0.175 → 0.177.4</text>
+<text x="858" y="389" class="b">Cloud task 脚本化 / thread 恢复 / JSON 事件流</text>
+<text x="858" y="418" class="b">多 Agent session ownership 与插件 hooks</text>
+<rect x="858" y="447" width="640" height="32" rx="8" fill="#e1f5f2"/>
+<text x="874" y="469" class="label">意义：从交互式编码工具走向可编排任务运行时</text>
+<text x="96" y="580" class="label">03 / EMBODIED AI</text>
+<text x="96" y="628" class="num">Humanoid World</text>
+<text x="96" y="667" class="b">50 个真实场景重建 · 约 1,000 个交互资产</text>
+<text x="96" y="696" class="b">100 项任务：基础交互 / 灵巧操作 / 长时组合</text>
+<rect x="96" y="725" width="640" height="32" rx="8" fill="#f0eafb"/>
+<text x="112" y="747" class="label">发现：基础任务可迁移，长时组合任务仍需真实示范微调</text>
+<text x="858" y="580" class="label">04 / REAL-WORLD INTERACTION</text>
+<text x="858" y="628" class="num">Gemini Transcribe 1 / Live 1</text>
+<text x="858" y="667" class="b">批处理：最长 8 小时音频 · 词级时间戳</text>
+<text x="858" y="696" class="b">实时：88 种语言 · 面向语音 Agent 与电话</text>
+<rect x="858" y="725" width="640" height="32" rx="8" fill="#fbf0df"/>
+<text x="874" y="747" class="label">意义：实时交互与长音频理解采用不同工程优化路径</text>
+</g>
+<rect x="64" y="812" width="1472" height="54" rx="12" fill="#dce8f0"/>
+<text x="88" y="845" class="t">研究侧：AlphaFold Kinome / CryoAnalysisBench　　工程侧：权限、可恢复性、物理闭环与安全边界</text>
+<text x="1536" y="888" text-anchor="end" class="small" fill="#496579">原创编辑信息图 · 数据/参数均以报告内原始来源为准</text>
+</svg>
